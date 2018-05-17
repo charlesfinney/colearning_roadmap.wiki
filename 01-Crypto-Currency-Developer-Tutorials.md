@@ -23,6 +23,10 @@
 - [Uncategorized links](#uncategorized)
 
 ## Tutorials
+<p align="center">
+  <img src="https://github.com/charlesfinney/ultimate_web_framework/blob/master/docs/images/solidity_churchill.png" width="400" alt="Solidity">
+</p>
+
 #### Solidity tutorials
 https://ethereumbuilders.gitbooks.io/guide/content/en/solidity_tutorials.html
 
