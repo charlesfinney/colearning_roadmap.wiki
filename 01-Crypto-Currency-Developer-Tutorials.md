@@ -18,8 +18,8 @@
 - [Search Engine](#build-your-own-search-engine)
 - [Shell](#build-your-own-shell)
 - [Template Engine](#build-your-own-template-engine)
-- [Web Search Engine](#build-your-own-web-search-engine)
-- [Crypto Currency/Blockchain links](#crypto-currency-&-blockchain-links)
+- [Universal GUI Apps](#universal-gui-apps)
+- [Blockchain links](#blockchain-links)
 - [Uncategorized links](#uncategorized)
 
 ## Tutorials
@@ -176,7 +176,7 @@ Actual Hosted Crypto Currency Wallets:
 - [**Sia** UI](http://sia.tech/apps/) — SC wallet, file hosting, storage.
 - [**LBRY**](https://lbry.io) — LBRY wallet, media consumption & publishing platform.
 
-## Crypto Currency & Blockchain links
+## Blockchain links
 
 - [Blocknet The Internet of Blockchains](https://www.blocknet.co/)
 - [Bit](https://github.com/ofek/bit) — Python’s fastest Bitcoin library with an API allowing transactions
