@@ -9,12 +9,7 @@
 - [Blockchain / Cryptocurrency](#build-your-own-blockchain--cryptocurrency)
 - [Bot](#build-your-own-bot)
 - [Database](#build-your-own-database)
-- [Docker](#build-your-own-docker)
-- [Emulator](#build-your-own-emulator)
-- [Front-end Framework / Library](#build-your-own-front-end-framework--library)
-- [Game](#build-your-own-game)
-- [Git](#build-your-own-git)
-- [Network Stack](#build-your-own-network-stack)
+
 - [Neural Network](#build-your-own-neural-network)
 - [Operating System](#build-your-own-operating-system)
 - [Physics Engine](#build-your-own-physics-engine)
@@ -24,8 +19,8 @@
 - [Shell](#build-your-own-shell)
 - [Template Engine](#build-your-own-template-engine)
 - [Web Search Engine](#build-your-own-web-search-engine)
-- [Web Server](#build-your-own-web-server)
-- [Uncategorized](#uncategorized)
+- [Crypto Currency/Blockchain links](#crypto-currency/blockchain-links)
+- [Uncategorized links](#uncategorized)
 
 ## Tutorials
 #### Solidity tutorials
@@ -61,6 +56,7 @@ https://ethereumbuilders.gitbooks.io/guide/content/en/solidity_tutorials.html
 * [**JavaScript**: *How to create a Neural Network in JavaScript in only 30 lines of code*](https://medium.freecodecamp.org/how-to-create-a-neural-network-in-javascript-in-only-30-lines-of-code-343dafc50d49)
 * [**Python**: *Optical Character Recognition (OCR)*](http://aosabook.org/en/500L/optical-character-recognition-ocr.html)
 * [**Python**: *A Neural Network in 11 lines of Python*](https://iamtrask.github.io/2015/07/12/basic-python-network/)
+
 #### Build your own `Bot`
 
 * [**Haskell**: *Roll your own IRC bot*](https://wiki.haskell.org/Roll_your_own_IRC_bot)
@@ -79,7 +75,9 @@ https://ethereumbuilders.gitbooks.io/guide/content/en/solidity_tutorials.html
 * [**Python**: *Create a Twitter Bot in Python Using Tweepy*](https://medium.freecodecamp.org/creating-a-twitter-bot-in-python-with-tweepy-ac524157a607)
 * [**Python**: *Creating Reddit Bot with Python & PRAW*](https://www.youtube.com/playlist?list=PLIFBTFgFpoJ9vmYYlfxRFV6U_XhG-4fpP) [video]
 * [**R**: *Build A Cryptocurrency Trading Bot with R*](https://towardsdatascience.com/build-a-cryptocurrency-trading-bot-with-r-1445c429e1b1)
+
 #### Build your own `Template Engine`
+
 * [**JavaScript**: *JavaScript template engine in just 20 lines*](http://krasimirtsonev.com/blog/article/Javascript-template-engine-in-just-20-line)
 * [**Python**: *Approach: Building a toy template engine in Python*](http://alexmic.net/building-a-template-engine/)
 * [**Python**: *A Template Engine*](http://aosabook.org/en/500L/a-template-engine.html)
