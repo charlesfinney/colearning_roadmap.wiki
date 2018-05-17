@@ -30,6 +30,8 @@
 #### Solidity tutorials
 https://ethereumbuilders.gitbooks.io/guide/content/en/solidity_tutorials.html
 
+<sup>[back to table of contents](#table-of-contents)</sup>
+
 #### Build your own `Blockchain / Cryptocurrency`
 
 * [**ATS**: *Functional Blockchain*](https://beta.observablehq.com/@galletti94/functional-blockchain)
@@ -61,6 +63,8 @@ https://ethereumbuilders.gitbooks.io/guide/content/en/solidity_tutorials.html
 * [**Python**: *Optical Character Recognition (OCR)*](http://aosabook.org/en/500L/optical-character-recognition-ocr.html)
 * [**Python**: *A Neural Network in 11 lines of Python*](https://iamtrask.github.io/2015/07/12/basic-python-network/)
 
+<sup>[back to table of contents](#table-of-contents)</sup>
+
 #### Build your own `Bot`
 
 * [**Haskell**: *Roll your own IRC bot*](https://wiki.haskell.org/Roll_your_own_IRC_bot)
@@ -79,13 +83,16 @@ https://ethereumbuilders.gitbooks.io/guide/content/en/solidity_tutorials.html
 * [**Python**: *Create a Twitter Bot in Python Using Tweepy*](https://medium.freecodecamp.org/creating-a-twitter-bot-in-python-with-tweepy-ac524157a607)
 * [**Python**: *Creating Reddit Bot with Python & PRAW*](https://www.youtube.com/playlist?list=PLIFBTFgFpoJ9vmYYlfxRFV6U_XhG-4fpP) [video]
 * [**R**: *Build A Cryptocurrency Trading Bot with R*](https://towardsdatascience.com/build-a-cryptocurrency-trading-bot-with-r-1445c429e1b1)
-
+<sup>[back to table of contents](#table-of-contents)</sup>
 #### Build your own `Template Engine`
 
 * [**JavaScript**: *JavaScript template engine in just 20 lines*](http://krasimirtsonev.com/blog/article/Javascript-template-engine-in-just-20-line)
 * [**Python**: *Approach: Building a toy template engine in Python*](http://alexmic.net/building-a-template-engine/)
 * [**Python**: *A Template Engine*](http://aosabook.org/en/500L/a-template-engine.html)
 * [**Ruby**: *How to write a template engine in less than 30 lines of code*](http://bits.citrusbyte.com/how-to-write-a-template-library/)
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
 #### Build your own `Web Server`
 * [**C#**: *Writing a Web Server from Scratch*](https://www.codeproject.com/Articles/859108/Writing-a-Web-Server-from-Scratch)
 * [**Node.js**: *Let's code a web server from scratch with NodeJS Streams*](https://www.codementor.io/ziad-saab/let-s-code-a-web-server-from-scratch-with-nodejs-streams-h4uc9utji)
@@ -107,7 +114,7 @@ https://ethereumbuilders.gitbooks.io/guide/content/en/solidity_tutorials.html
 
 ## Crypto Currency Evangelists 
 Charles finney
-
+<sup>[back to table of contents](#table-of-contents)</sup>
 ## Crypto Currency Market Tools & Utilities
 
 - **[Coinbin.org](http://coinbin.org)** — Human–friendly API for quickly getting coin data (exchange rates, predictions, &c.)
@@ -121,7 +128,7 @@ Charles finney
 - [CoinMarketCap](https://coinmarketcap.com) — Shows all currencies on a real-time dashboard.
 - [CoinScanner.co](https://coinscanner.co/) — Gives you multiple trade routes from 1 crypto to another.
 - [MoneyHash](https://moneyhash.today) — Compare money markets with available hashing power and profitability on NiceHash.
-
+<sup>[back to table of contents](#table-of-contents)</sup>
 ## Crypto Currency Resesarch
 
 - [Overview of Cryptocurrencies](https://github.com/kilimchoi/cryptocurrency) — GitHub Repo.
@@ -144,7 +151,7 @@ Charles finney
       * [Daniel Jeffries](https://hackernoon.com/@dan.jeffries)
 
 
-
+<sup>[back to table of contents](#table-of-contents)</sup>
 ##  Crypto Currency Wallets
 
 ### Avoid Hosted Crypto Currency Wallets
@@ -155,17 +162,17 @@ Actual Hosted Crypto Currency Wallets:
 - [MyEtherWallet **ETH**](https://www.myetherwallet.com/)
 - [Dogechain **DOGE**](https://my.dogechain.info/#/wallet)
 - [Gamecredits **GAME**](https://wallet.gamecredits.com/dashboard/myWallet)
-
+<sup>[back to table of contents](#table-of-contents)</sup>
 ### Crypto Currency Debit Cards
 
 - [Cryptopay **BTC** Debit Card](https://cryptopay.me/join/03db9c17)
-
+<sup>[back to table of contents](#table-of-contents)</sup>
 ### Physical Crypto Currency Wallets
 
 - [**Sia** Paper Wallet](https://siapaperwallet.co)
 - [WalletGenerator.net](https://walletgenerator.net)
 - [Cryptosteel](https://cryptosteel.com) — Made of steel!
-
+<sup>[back to table of contents](#table-of-contents)</sup>
 ## Crypto Currency Exchanges
 
 - add bisq distinugush between decentralized and non
@@ -174,12 +181,12 @@ Actual Hosted Crypto Currency Wallets:
 - [Qvolta](https://qvolta.com) — Sell and buy crypto assets around the world for local payment methods.
 - [Coinwale](https://coinwale.com) - Anonymous cryptocurrency exchange.
 
-
+<sup>[back to table of contents](#table-of-contents)</sup>
 ## Universal GUI Apps
 
 - [**Sia** UI](http://sia.tech/apps/) — SC wallet, file hosting, storage.
 - [**LBRY**](https://lbry.io) — LBRY wallet, media consumption & publishing platform.
-
+<sup>[back to table of contents](#table-of-contents)</sup>
 ## Blockchain links
 
 - [Blocknet The Internet of Blockchains](https://www.blocknet.co/)
@@ -193,6 +200,8 @@ Actual Hosted Crypto Currency Wallets:
 - [URI scheme for Blockchain exploration](https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-August/010712.html)
 - [Blockply](https://blockply.com/) — Collection of the most interesting and outstanding blockchain projects
 - [Blockchain demo](https://github.com/anders94/blockchain-demo) — Web-based demonstration of blockchain concepts.
+
+<sup>[back to table of contents](#table-of-contents)</sup>  
 
 ## Algos supported by [NiceHash Stratum Proxy](https://www.nicehash.com/?)
 
@@ -226,7 +235,7 @@ Actual Hosted Crypto Currency Wallets:
 - `Sia` (**SC**)
 - `Blake2`s (NevaCoin, Netko Coin, Verge, TajCoin)
 - `Skunk` (Signatum Coin / **SIGT**)
-
+<sup>[back to table of contents](#table-of-contents)</sup>
 #### Uncategorized
 * [**(any)**: *From NAND to Tetris: Building a Modern Computer From First Principles*](http://nand2tetris.org/)
 * [**Alloy**: *The Same-Origin Policy*](http://aosabook.org/en/500L/the-same-origin-policy.html)
