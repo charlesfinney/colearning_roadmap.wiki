@@ -5,7 +5,7 @@
 
 ## Table of contents
 
-- [Solidity tutorials](#solidity_tutorials)
+- [Solidity tutorials](#solidity-tutorials)
 - [Blockchain / Cryptocurrency](#build-your-own-blockchain--cryptocurrency)
 - [Bot](#build-your-own-bot)
 - [Database](#build-your-own-database)
