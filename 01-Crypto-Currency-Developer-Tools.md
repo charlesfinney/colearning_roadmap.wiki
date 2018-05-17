@@ -161,7 +161,7 @@ Actual Hosted Crypto Currency Wallets:
 
 ## How to contribute
 
-Contributions are very welcome: [Submit tutorial](https://github.com/charlesfinney/colearning_roadmap/wiki/01-Crypto-Currency-Developer-Tools/issues/new)
+Contributions are very welcome: [Submit tutorial](https://github.com/charlesfinney/colearning_roadmap/issues/new)
 
 ----------------------------------
 
