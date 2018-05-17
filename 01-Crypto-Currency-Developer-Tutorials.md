@@ -5,7 +5,7 @@
 
 ## Table of contents
 
-- [3D Renderer](#build-your-own-3d-renderer)
+- [Solidity tutorials](#solidity_tutorials)
 - [Blockchain / Cryptocurrency](#build-your-own-blockchain--cryptocurrency)
 - [Bot](#build-your-own-bot)
 - [Database](#build-your-own-database)
@@ -28,6 +28,9 @@
 - [Uncategorized](#uncategorized)
 
 ## Tutorials
+#### Solidity tutorials
+https://ethereumbuilders.gitbooks.io/guide/content/en/solidity_tutorials.html
+
 #### Build your own `Blockchain / Cryptocurrency`
 
 * [**ATS**: *Functional Blockchain*](https://beta.observablehq.com/@galletti94/functional-blockchain)
