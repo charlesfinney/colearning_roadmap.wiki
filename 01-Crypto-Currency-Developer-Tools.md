@@ -73,16 +73,12 @@ Actual Hosted Crypto Currency Wallets:
 - [Coinwale](https://coinwale.com) - Anonymous cryptocurrency exchange.
 
 
-## ☤ Universal GUI Apps
+## Universal GUI Apps
 
 - [**Sia** UI](http://sia.tech/apps/) — SC wallet, file hosting, storage.
 - [**LBRY**](https://lbry.io) — LBRY wallet, media consumption & publishing platform.
 
-
-[![](https://miner.nicehash.com/images/landing-pages/nhm/nhm2.svg)](https://miner.nicehash.com/)
-- [MinerGate](https://minergate.com) - Mine the most profitable cryptocurrency.
-
-## ☤ Cool Coin/Blockchain Stuff
+## Crypto Currency/Blockchain links
 
 - [Blocknet The Internet of Blockchains](https://www.blocknet.co/)
 - [Bit](https://github.com/ofek/bit) — Python’s fastest Bitcoin library with an API allowing transactions
@@ -96,7 +92,7 @@ Actual Hosted Crypto Currency Wallets:
 - [Blockply](https://blockply.com/) — Collection of the most interesting and outstanding blockchain projects
 - [Blockchain demo](https://github.com/anders94/blockchain-demo) — Web-based demonstration of blockchain concepts.
 
-## ☤ Algos supported by [NiceHash Stratum Proxy](https://www.nicehash.com/?)
+## Algos supported by [NiceHash Stratum Proxy](https://www.nicehash.com/?)
 
 - `Scrypt` (Litecoin / **[LTC](http://coinbin.org/ltc)**)
 - `SHA256` (Bitcoin / **[BTC](http://coinbin.org/btc)**)
@@ -129,7 +125,43 @@ Actual Hosted Crypto Currency Wallets:
 - `Blake2`s (NevaCoin, Netko Coin, Verge, TajCoin)
 - `Skunk` (Signatum Coin / **SIGT**)
 
+#### Uncategorized
+* [**(any)**: *From NAND to Tetris: Building a Modern Computer From First Principles*](http://nand2tetris.org/)
+* [**Alloy**: *The Same-Origin Policy*](http://aosabook.org/en/500L/the-same-origin-policy.html)
+* [**C**: *Building a software and hardware stack for a simple computer from scratch*](https://www.youtube.com/watch?v=ZjwvMcP3Nf0&list=PLU94OURih-CiP4WxKSMt3UcwMSDM3aTtX) [video]
+* [**C**: *Build Your Own Text Editor*](https://viewsourcecode.org/snaptoken/kilo/)
+* [**C**: *How to Write a Video Player in Less Than 1000 Lines*](http://dranger.com/ffmpeg/ffmpeg.html)
+* [**C**: *Learn how to write a hash table in C*](https://github.com/jamesroutley/write-a-hash-table)
+* [**C**: *Writing an SVG Library*](http://www.code-in-c.com/writing-svg-library-c/)
+* [**C++**: *Build your own VR headset for $100*](https://github.com/relativty/Relativ)
+* [**C++**: *How X Window Managers work and how to write one*](https://seasonofcode.com/posts/how-x-window-managers-work-and-how-to-write-one-part-i.html)
+* [**C++**: *Writing a Linux Debugger*](https://blog.tartanllama.xyz/writing-a-linux-debugger-setup/)
+* [**C++**: *How a 64k intro is made*](http://www.lofibucket.com/articles/64k_intro.html)
+* [**C#**: *C# Networking: Create a TCP chater server, TCP games, UDP Pong and more*](https://16bpp.net/tutorials/csharp-networking)
+* [**Go**: *Build a web application in Go*](https://www.sohamkamani.com/blog/2017/09/13/how-to-build-a-web-application-in-golang/)
+* [**Java**: *Build a Flashlight App*](https://www.youtube.com/watch?v=dhWL4DC7Krs) [video]
+* [**JavaScript**: *Learn JavaScript Promises by Building a Promise from Scratch*](https://levelup.gitconnected.com/understand-javascript-promises-by-building-a-promise-from-scratch-84c0fd855720)
+* [**JavaScript**: *Implementing promises from scratch (TDD way)*](https://www.mauriciopoppe.com/notes/computer-science/computation/promises/)
+* [**Nim**: *Writing a DMIDecode Parser*](https://xmonader.github.io/nimdays/day1_dmidecode.html#cid1)
+* [**Nim**: *Writing a Bencode Parser*](https://xmonader.github.io/nimdays/day2_bencode.html#cid4)
+* [**Nim**: *Writing a INI Parser*](https://xmonader.github.io/nimdays/day5_iniparser.html#cid13)
+* [**Nim**: *Writing a Link Checker*](https://xmonader.github.io/nimdays/day4_asynclinkschecker.html#cid10)
+* [**Nim**: *Writing a stow alternative to manage dotfiles*](https://xmonader.github.io/nimdays/day6_nistow.html#cid16)
+* [**Nim**: *Writing a URL Shortening Service*](https://xmonader.github.io/nimdays/day7_shorturl.html#cid20)
+* [**Python**: *How to Build a Kick-Ass Mobile Document Scanner in Just 5 Minutes*](https://www.pyimagesearch.com/2014/09/01/build-kick-ass-mobile-document-scanner-just-5-minutes/)
+* [**Python**: *Continuous Integration System*](http://aosabook.org/en/500L/a-continuous-integration-system.html)
+* [**Python**: *Building a Facial Recognition Pipeline with Deep Learning in Tensorflow*](https://hackernoon.com/building-a-facial-recognition-pipeline-with-deep-learning-in-tensorflow-66e7645015b8)
+* [**Python**: *Recommender Systems in Python: Beginner Tutorial*](https://www.datacamp.com/community/tutorials/recommender-systems-python)
+* [**Python**: *Write SMS-spam detector with Scikit-learn*](https://medium.com/@kopilov.vlad/detect-sms-spam-in-kaggle-with-scikit-learn-5f6afa7a3ca2)
+* [**Python**: *A Simple Content-Based Recommendation Engine in Python*](http://blog.untrod.com/2016/06/simple-similar-products-recommendation-engine-in-python.html)
+* [**Ruby**: *A Pedometer in the Real World*](http://aosabook.org/en/500L/a-pedometer-in-the-real-world.html)
+* [**Ruby**: *Writing a CI Server*](https://developer.github.com/v3/guides/building-a-ci-server/)
+* [**Rust**: *Let's build a browser engine*](https://limpet.net/mbrubeck/2014/08/08/toy-layout-engine-1.html)
+* [**Rust**: *Building a DNS server in Rust*](https://github.com/EmilHernvall/dnsguide/blob/master/README.md)
 
+## How to contribute
+
+Contributions are very welcome: [Submit tutorial](https://github.com/charlesfinney/colearning_roadmap/wiki/01-Crypto-Currency-Developer-Tools/issues/new)
 
 ----------------------------------
 
@@ -143,5 +175,7 @@ If you'd like to donate towards our efforts in the open source world, you can us
 - **[LTC](http://coinbin.org/ltc)**: `$$$$$$`
 - **[LBC](http://coinbin.org/lbc)**: `$$$$$$`
 - **[SC](http://coinbin.org/sc)**: `$$$$$$`
+## License
 
+[![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 ## contact footer
