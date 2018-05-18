@@ -1,7 +1,12 @@
+
+<p align="center">
+  <img src="https://github.com/charlesfinney/ultimate_web_framework/blob/master/docs/images/solidity_churchill.png" width="400" alt="Solidity">
+</p>
+
 #### If you find a relevant tutorial Please, because we need all the insight we can get  
 **[[Submit tutorial](https://github.com/danistefanovic/build-your-own-x/issues/new)]**
 
-## ![Crypto Currency Developer Tutorials](#.png)
+## ![Crypto Currency Developer Tutorials](https://github.com/charlesfinney/ultimate_web_framework/blob/master/docs/images/solidity_churchill.png)
 
 ## Table of contents
 
@@ -23,9 +28,7 @@
 - [Uncategorized links](#uncategorized)
 
 ## Tutorials
-<p align="center">
-  <img src="https://github.com/charlesfinney/ultimate_web_framework/blob/master/docs/images/solidity_churchill.png" width="400" alt="Solidity">
-</p>
+
 
 #### Solidity tutorials
 https://ethereumbuilders.gitbooks.io/guide/content/en/solidity_tutorials.html
