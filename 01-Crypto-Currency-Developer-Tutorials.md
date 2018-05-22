@@ -3,8 +3,8 @@
   <img src="https://github.com/charlesfinney/ultimate_web_framework/blob/master/docs/images/solidity_churchill.png" width="400" alt="Solidity">
 </p>
 
-#### If you find a relevant tutorial Please, because we need all the insight we can get  
-**[[Submit tutorial](https://github.com/danistefanovic/build-your-own-x/issues/new)]**
+#### If you find a relevant tutorial Please, adding information always welcome  
+**[[Submit tutorial](https://github.com/charlesfinney/colearning_roadmap/issues/new    )]**
 
 ## ![Crypto Currency Developer Tutorials](https://github.com/charlesfinney/ultimate_web_framework/blob/master/docs/images/solidity_churchill.png)
 
